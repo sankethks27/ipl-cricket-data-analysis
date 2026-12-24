@@ -1,0 +1,9 @@
+{
+  "unique_matches": 1243,
+  "unique_delivery_keys": 295732,
+  "total_delivery_rows": 295732,
+  "matches_with_blank_city": 51,
+  "matches_missing_player_of_match": 9,
+  "penalty_runs_outside_deliveries": 0,
+  "delivery_run_reconciliations_failed": 0
+}

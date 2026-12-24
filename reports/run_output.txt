@@ -1,0 +1,31 @@
+Matches: 1,243
+Deliveries: 295,732
+Coverage: 2008-04-18 to 2026-05-31
+Matches with winner: 1,234
+Toss winner won: 51.38% of decided matches
+
+Team Summary
+                       team  matches  wins
+             Mumbai Indians      291   157
+        Chennai Super Kings      266   148
+Royal Challengers Bengaluru      286   145
+      Kolkata Knight Riders      278   142
+             Delhi Capitals      281   129
+
+Batting Leaders
+   player  runs
+  V Kohli  9336
+RG Sharma  7329
+ S Dhawan  6769
+DA Warner  6565
+ KL Rahul  5815
+
+Bowling Leaders
+   player  wickets
+YS Chahal      233
+  B Kumar      226
+SP Narine      207
+PP Chawla      192
+JJ Bumrah      187
+
+Saved three processed CSVs, eight summary tables, metrics and eight charts.

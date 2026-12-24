@@ -1,0 +1,14 @@
+test_bowling_wickets (test_analysis.IPLTests.test_bowling_wickets) ... ok
+test_delivery_unique_keys (test_analysis.IPLTests.test_delivery_unique_keys) ... ok
+test_extras_reconcile (test_analysis.IPLTests.test_extras_reconcile) ... ok
+test_franchise_aliases (test_analysis.IPLTests.test_franchise_aliases) ... ok
+test_innings_runs_reconcile (test_analysis.IPLTests.test_innings_runs_reconcile) ... ok
+test_no_ball_and_wide (test_analysis.IPLTests.test_no_ball_and_wide) ... ok
+test_outcome_types (test_analysis.IPLTests.test_outcome_types) ... ok
+test_pinned_source_count (test_analysis.IPLTests.test_pinned_source_count) ... ok
+test_regular_only_leaders_and_rates (test_analysis.IPLTests.test_regular_only_leaders_and_rates) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 7.108s
+
+OK

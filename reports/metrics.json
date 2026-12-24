@@ -1,0 +1,21 @@
+{
+  "matches": 1243,
+  "delivery_records": 295732,
+  "regular_delivery_records": 295557,
+  "super_over_delivery_records": 175,
+  "innings": 2514,
+  "super_over_innings": 34,
+  "legal_balls_regular": 284465,
+  "decided_matches": 1234,
+  "matches_without_winner": 9,
+  "eliminator_decisions": 16,
+  "matches_with_special_outcome_method": 23,
+  "first_date": "2008-04-18",
+  "last_date": "2026-05-31",
+  "seasons": 19,
+  "franchises_normalized": 15,
+  "toss_winner_wins": 634,
+  "toss_winner_decided_pct": 51.37763371150729,
+  "conventional_batting_order_matches": 1195,
+  "regular_runs": 401423
+}

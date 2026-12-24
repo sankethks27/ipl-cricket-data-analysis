@@ -1,0 +1,11 @@
+{
+  "source": "Cricsheet Indian Premier League male match data, JSON format",
+  "source_page": "https://cricsheet.org/downloads/",
+  "archive_url": "https://cricsheet.org/downloads/ipl_male_json.zip",
+  "format": "https://cricsheet.org/format/json/",
+  "license": "Open Data Commons Attribution License v1.0",
+  "license_url": "https://cricsheet.org/licensing/",
+  "retrieved": "2026-12-21",
+  "sha256": "96095d5d091d155a459f99c20fcc5e641bcfe1812f81be5514e758a0ba0b5f4c",
+  "original_json_matches": 1243
+}
