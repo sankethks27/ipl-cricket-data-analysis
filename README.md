@@ -1,5 +1,9 @@
 # Project 02 — IPL Cricket Data Analysis
 
+## Steamlit Live Application
+
+https://sanketh-ipl-analysis.streamlit.app/
+
 **Phase 21 · Beginner · Python, Pandas, EDA, data visualization**
 
 ## Real-world problem
